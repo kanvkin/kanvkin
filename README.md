@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://lanyard.cnrad.dev/api/1194779746517659689?theme=dark&bg=0d1117&borderRadius=12px&showDisplayName=true&hideDiscrim=true" alt="Discord durumum" />
+  <img src="https://lanyard.cnrad.dev/api/1194779746517659689?theme=dark&bg=0d1117&borderRadius=12px&showDisplayName=true&hideDiscrim=true&idleMessage=blados" alt="Discord durumum" />
 </p>
 
 ---
